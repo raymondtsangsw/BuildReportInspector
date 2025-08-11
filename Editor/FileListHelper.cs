@@ -58,7 +58,7 @@ namespace Unity.BuildReportInspector
                 return;
 #endif
 
-            var files = report.GetFiles();
+            var files = report.files;
 
             // Track archive paths and their base filenames for AssetBundle or manifest files
             var archivePathToFileName = new Dictionary<string, string>();
